@@ -1,0 +1,109 @@
+/* Background body */
+body {
+    background-color: #F5DEB3; /* Wheat - coklat muda */
+}
+
+/* Kotak Selamat Datang */ 
+.welcome-header {
+    position: relative;
+    align-items: center;             /* Jarak antara logo dan teks */
+    background-color: #8B4513; /* Saddle Brown - coklat gelap */
+    border-radius: 10px;
+    padding: 24px 32px;
+    width: auto;
+    text-align: center; /* Teks di tengah */
+}
+
+/* Logo Skensa bulat di kiri atas */
+.logo-skensa {
+    position: absolute;
+    left: 32px;      /* Jarak dari kiri kotak */
+    top: 50%;
+    transform: translateY(-50%);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin: 0;
+}
+
+
+/* Layout utama: sidebar dan konten */
+.main-layout {
+    display: flex;
+    flex-direction:row;
+    width: 100%;
+    gap: 32px;
+    margin-bottom: 10px;
+}
+
+/* Konten utama */
+.content {
+    flex: 1;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 280px;
+    flex-direction:row;
+    background: #A0522D; /* Sienna - coklat sedang */
+    padding: 20px;       /* Padding dalam sidebar */
+    border-radius: 12px;      /* Sudut membulat */
+    margin-bottom: 24px;      /* Jarak bawah sidebar */
+
+}
+
+/* Sidebar link styles */
+.sidebar a {
+    font-size: 10px;
+    color: inherit;
+    text-decoration: none;
+    transition: 
+        font-size 0.2s,
+        color 0.2s,
+        background 0.2s;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* Box Cerita */
+.story-box {
+    background-color: #D2B48C; /* Tan - coklat terang */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Foto profil di sidebar */
+.sidebar-profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+/* Box Harapan */
+.hope-box {
+    background-color: #D2B48C; /* Tan - coklat terang */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Dekorasi teks di box */
+.story-box p, .hope-box p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Foto profil di konten */
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
